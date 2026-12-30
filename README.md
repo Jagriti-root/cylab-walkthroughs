@@ -7,7 +7,7 @@ jagriti@root:~$ ./learn --cylab
 
 ## What is CyLab Security Academy?
 
-A training platform built around capture-the-flag challenges: each one asks you to find a hidden piece of text called a flag. These are my notes in my own words. **No flags or passwords.**
+A training platform built around capture-the-flag challenges: each one asks you to find a hidden piece of text called a flag. These are my walkthroughs. **No flags or passwords.**
 
 ## Learning paths
 

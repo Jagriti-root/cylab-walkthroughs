@@ -2,32 +2,37 @@
 
 ## What is a flag?
 
-A flag is a piece of text that proves you solved a challenge. It has a fixed format with curly braces and often swaps letters for numbers, so copy it instead of typing it.
+A piece of text that proves you solved a challenge. It has a fixed format with curly braces and often swaps letters for numbers, so copy it instead of typing it.
 
-**Practised:** finding flags by following instructions, opening a website and downloading a file.
+## Solutions
 
-## The webshell
+### Finding your first flags (3 challenges)
 
-A real Linux terminal inside the browser, so nothing needs installing. The line ending in `$` is the **prompt**: the computer is ready for a command.
+1. Read the challenge instructions.
+2. Get the flag the way they describe: copy it, open a website, or download a file.
+3. Submit the whole flag, including the braces.
 
-After login, many systems show a **Message of the Day**, a short note from the administrator. One challenge used it.
+### Meet the webshell
 
-## Connecting with SSH
+1. Open the webshell, a Linux terminal in the browser.
+2. Log in with your account.
+3. Read the **Message of the Day** printed after login. The flag is there.
+
+### Connecting with SSH
+
+1. Copy the port, username and host from the challenge.
+2. Run:
 
 ```bash
-ssh -p PORT user@host
+ssh -p PORT ctf-player@HOST
 ```
 
-| Part | Meaning |
-|---|---|
-| `ssh` | the program |
-| `-p PORT` | which port to connect to |
-| `user` | who you log in as |
-| `host` | the remote machine |
+3. Enter the password given in the challenge. Nothing shows while you type.
+4. The flag appears on the remote machine.
 
 ## Key takeaways
 
 - Flags are exact, so copy and paste them.
-- SSH lets you use another computer's terminal from your own.
+- `-p` sets the port in `ssh`.
 
 [← Path](README.md) | [Next →](02-basic-commands.md)
