@@ -1,4 +1,4 @@
-# Entering Basic Commands
+# Entering Practice Commands
 
 ## The basics
 
@@ -43,4 +43,4 @@ giveflag --show-all
 - The program decides what each option means.
 - Try `-h` or `--help` when stuck.
 
-[← Previous](01-onboarding.md) | [Path](README.md)
+[← Previous](01-onboarding.md) | [Path](README.md) | [Next →](03-less-pager.md)
