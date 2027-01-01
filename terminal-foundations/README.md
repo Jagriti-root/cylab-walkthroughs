@@ -9,5 +9,6 @@ My walkthroughs from a beginner path about getting comfortable in a Linux termin
 | [3. Reading long text](03-less-pager.md) | `man`, `less` |
 | [4. Real Linux commands](04-real-commands.md) | `ls`, `cat`, `base64` |
 | [5. Tab completion](05-tab-completion.md) | Tab, `cd`, `find` |
+| [6. Network commands](06-network-commands.md) | `nc`, `wget`, `curl` |
 
 [← All paths](../README.md)
